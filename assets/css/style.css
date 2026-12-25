@@ -1,8 +1,8 @@
 @font-face {
     font-family: 'Google Sans';
     src: url('./assets/fonts/Google_Sans/GoogleSans-Regular.ttf') format('truetype');
-    font-weight: normal;
-    font-style: normal;
+    font-weight: bold;
+    font-style: bold;
 }
 * {
   margin: 0;
@@ -11,7 +11,7 @@
 }
 
 body {
-    background-color: #75604a;
+    background-color: #4d4d4d;
 }
 
 h1 {
@@ -21,14 +21,30 @@ h1 {
     font-size: 40px;
 }
 
+h2 {
+    text-align: center;
+    font-family: 'Google Sans', sans-serif;
+    color: white;
+    font-size: 30px;
+}
+
+p{
+    text-align: center;
+    font-family: 'Google Sans', sans-serif;
+    color: white;
+    font-size: 20px;
+
+}
+
+
 header{
-    background-color: #c5a07c;
+    background-color: #2d2d2d;
     border-radius: 50px;
     text-align: center;
 }
 
 footer{
-    background-color: #c5a07c;
+    background-color: #2d2d2d;
     border-radius: 50px;
 }
 
@@ -40,6 +56,21 @@ footer{
 }
 
 .items img {
+  width: 100%;          
+  height: 250px;        
+  object-fit: cover;    
+  border-radius: 15px;  
+}
+
+
+.tys {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+  gap: 20px;
+  padding: 40px 20px;
+}
+
+.tys img {
   width: 100%;          
   height: 250px;        
   object-fit: cover;    
