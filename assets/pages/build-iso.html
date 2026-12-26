@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+	<title>karos building the iso</title>
+	<link rel="stylesheet" href="/assets/css/layout.css">
+    <link rel="stylesheet" href="/assets/css/pics.css">
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <link rel="stylesheet" href="/assets/css/text.css">
+    <link rel="icon" type="image/svg+xml" href="/assets/logo/karos.svg">
+</head>
+for building the iso</h1>
+<p>please make sure to rename to latest.iso before uploading&nbsp;people
+with repo access and can be trusted will get acess to the file server
+on my homelab server with limited permissions ofc&nbsp;and then you
+should be about to upload using the upload feature&nbsp;in &quot;file
+manager and then the media folder and isos folder and then delete the
+old latest.iso and then upload the new latest.iso file&nbsp;this
+setup hopefully works without errors lol</p>
+<h1>Building</h1>
+<p>Install <font>live-build</font>
+on a Debian build host.</p>
+<pre>sudo apt update<br/>
+sudo apt install live-build</pre><p>
+From the repository root, run <font>lb
+config</font> as your regular user, then build the ISO.</p>
+<pre>lb config --clean<br/>
+the configs for lb config is in the auto folder so no need to add an 30 line command to terminal<br/>
+sudo lb build </pre><p>
+The ISO is saved as <font>live-image-amd64.hybrid.iso</font>
+in the repository root. Run</p>
+<pre>sudo lb clean<br/>
+incase of intrupted stop run<br/>
+sudo lb clean --purge</pre><p>
+to clean up before rebuilding.</p>
+<h1>video on doing it is right here</h1>
+<p>placeholder reeeeeeeeeeeeeeeeeeeeee</p>
+<p><br/>
+<br/>
+
+</p>
+</body>
+</html>

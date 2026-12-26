@@ -7,72 +7,9 @@
 * {
   margin: 0;
   padding: 0;
-  box-sizing: border-box; /* Includes padding in your widths */
+  box-sizing: border-box;
 }
 
 body {
-    background-color: #4d4d4d;
-}
-
-h1 {
-    text-align: center;
-    font-family: 'Google Sans', sans-serif;
-    color: white;
-    font-size: 40px;
-}
-
-h2 {
-    text-align: center;
-    font-family: 'Google Sans', sans-serif;
-    color: white;
-    font-size: 30px;
-}
-
-p{
-    text-align: center;
-    font-family: 'Google Sans', sans-serif;
-    color: white;
-    font-size: 20px;
-
-}
-
-
-header{
-    background-color: #2d2d2d;
-    border-radius: 50px;
-    text-align: center;
-}
-
-footer{
-    background-color: #2d2d2d;
-    border-radius: 50px;
-}
-
-.items {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
-  gap: 20px;
-  padding: 40px 20px;
-}
-
-.items img {
-  width: 100%;          
-  height: 250px;        
-  object-fit: cover;    
-  border-radius: 15px;  
-}
-
-
-.tys {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
-  gap: 20px;
-  padding: 40px 20px;
-}
-
-.tys img {
-  width: 100%;          
-  height: 250px;        
-  object-fit: cover;    
-  border-radius: 15px;  
+    background-color: #000000;
 }
